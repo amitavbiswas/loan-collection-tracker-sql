@@ -74,6 +74,23 @@ That is a product decision hiding in a reporting table: shift due dates that lan
 
 ## How it works
 
+```mermaid
+flowchart TD
+    A[Invoices] --> S1[Due date and amount<br/>step 1]
+    B[Collections] --> S2[Payments on the right day, split into parts<br/>steps 2 to 4]
+    S1 --> S5[Early, on time, missed or written off<br/>steps 5 to 7]
+    S2 --> S5
+    S5 --> S8[By due date: enters the overdue book<br/>step 8]
+    S5 --> S9[By collection date: leaves the overdue book<br/>steps 9 to 12]
+    S2 --> S13[Cash by day<br/>step 13]
+    S8 --> S16[Running overdue book and late fees<br/>steps 16 to 17]
+    S9 --> S16
+    S16 --> O[One row per day]
+    S13 --> O
+```
+
+The same flow, step by step:
+
 ```
 invoices ─► STEP 1  due date + collectible amount per invoice
 collections ─► STEP 2  every payment, with the midnight rule (00:00–00:59 → previous day)
