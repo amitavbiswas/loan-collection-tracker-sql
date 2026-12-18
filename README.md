@@ -1,12 +1,24 @@
+<!-- house-style -->
+<div align="center">
+
+<a href="https://amitavbiswas.github.io/work/collection-tracker.html"><img src="screenshots/output-1.png" alt="Projected against on-time against missed, per day" width="100%"></a>
+
 # Daily Loan Collection Tracker (SQL)
 
-**One query that tells a lending business, every morning, exactly what was due, what came in, what was missed and what is still sitting in the overdue book, and that matches the operations dashboard to the last unit of currency.**
+<p><b>One query that tells a lending business every morning what was due, what came in, what was missed and what is still overdue.</b></p>
 
-`MySQL 8` · `CTEs` · `Window functions` · `Metabase` · `Credit risk / collections`
+<p><img src="https://img.shields.io/badge/MySQL-8-ffb547?style=flat-square&labelColor=070b1a&logo=mysql&logoColor=white" alt="MySQL 8">
+<img src="https://img.shields.io/badge/SQL-CTEs%20%2B%20window%20functions-ffb547?style=flat-square&labelColor=070b1a" alt="SQL CTEs + window functions">
+<img src="https://img.shields.io/badge/BI-Metabase-ffb547?style=flat-square&labelColor=070b1a&logo=metabase&logoColor=white" alt="BI Metabase">
+<img src="https://img.shields.io/badge/Domain-collections-ffb547?style=flat-square&labelColor=070b1a" alt="Domain collections"></p>
 
-Built by **Amitav Biswas**, Senior Data & BI Analyst, for a bank-funded embedded lending product in Bangladesh (short-term credit for retailers, suppliers and dealers).
+<p><a href="https://amitavbiswas.github.io/work/collection-tracker.html">Case study</a> &nbsp;·&nbsp; <a href="#how-it-works">How it works</a> &nbsp;·&nbsp; <a href="#sample-output">Sample output</a> &nbsp;·&nbsp; <a href="COLUMNS.md">Columns</a></p>
+
+</div>
 
 ---
+
+Built by **Amitav Biswas**, Senior Data & BI Analyst, for a bank-funded embedded lending product in Bangladesh (short-term credit for retailers, suppliers and dealers).
 
 ## The problem
 
@@ -52,11 +64,20 @@ Built-in checks a reviewer can verify on any row:
 
 Live result in Metabase, last 11 days (233 daily rows in total). Currency amounts are masked; invoice counts are real.
 
-![View 1: projected vs on-time vs missed](screenshots/output-1.png)
-![View 2: cash and overdue book](screenshots/output-2.png)
-![View 3: late-fee exposure and overdue incl. today](screenshots/output-3.png)
-![View 4: dashboard match, service charge and late fees](screenshots/output-4.png)
-![View 5: dashboard match, collected and pending](screenshots/output-5.png)
+<table>
+<tr>
+<td width="50%" valign="top"><a href="screenshots/output-1.png"><img src="screenshots/output-1.png" alt="View 1: projected vs on-time vs missed"></a><br><sub>View 1: projected vs on-time vs missed</sub></td>
+<td width="50%" valign="top"><a href="screenshots/output-2.png"><img src="screenshots/output-2.png" alt="View 2: cash and overdue book"></a><br><sub>View 2: cash and overdue book</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="screenshots/output-3.png"><img src="screenshots/output-3.png" alt="View 3: late-fee exposure and overdue incl. today"></a><br><sub>View 3: late-fee exposure and overdue incl. today</sub></td>
+<td width="50%" valign="top"><a href="screenshots/output-4.png"><img src="screenshots/output-4.png" alt="View 4: dashboard match, service charge and late fees"></a><br><sub>View 4: dashboard match, service charge and late fees</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="screenshots/output-5.png"><img src="screenshots/output-5.png" alt="View 5: dashboard match, collected and pending"></a><br><sub>View 5: dashboard match, collected and pending</sub></td>
+<td width="50%"></td>
+</tr>
+</table>
 
 ### Reading one row like the collections team does
 
@@ -139,3 +160,13 @@ The query went through nine versions. Each version was reconciled against the li
 ## Note on data
 
 Table and column names are generalised. The repository holds no raw data, customer details or currency amounts. The screenshots show daily invoice counts from the live report, with every amount masked. The query logic is the same as the production version.
+
+---
+
+<div align="center">
+
+<b>Amitav Biswas</b> · Senior Data &amp; BI Analyst · Dhaka, Bangladesh
+
+<a href="https://amitavbiswas.github.io">Portfolio</a> &nbsp;·&nbsp; <a href="https://amitavbiswas.github.io/work/collection-tracker.html">Case study</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/amitavbiswas/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/amitavbiswas">More projects</a>
+
+</div>
